@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DMARC Aggregate Report Reader | Local XML &amp; Gzip Analyzer</title>
+<meta name="description" content="Read DMARC aggregate XML and gzip reports in your browser. Inspect message counts by source IP, SPF and DKIM alignment, raw authentication results and dispositions.">
+<link rel="canonical" href="https://dat2503.github.io/dmarc-report-reader/">
+<link rel="stylesheet" href="style.css">
+<script defer src="reader.js"></script>
+<header><a href="https://tools.valoire.studio"><b>✳ &nbsp; Valoire tools</b></a><a href="https://github.com/dat2503/dmarc-report-reader">View source ↗</a></header>
+<main>
+<div class="tag">MAIL AUTHENTICATION &nbsp; / &nbsp; RUA</div>
+<h1>DMARC aggregate report reader</h1>
+<p>See which sources sent mail for your domain and how receivers evaluated it.</p>
+<section>
+<div class="line"><strong>Open a report</strong><button id="sample">Try a sample ↗</button></div>
+<label class="file">Choose file<input type="file" accept=".xml,.gz" aria-label="Choose XML or gzip file"></label>
+<span id="filename">.xml or .gz · 5 MiB file · 10 MiB expanded</span>
+<textarea spellcheck="false" autocomplete="off" autocapitalize="off" placeholder="Or paste DMARC XML here…" aria-label="Report XML"></textarea>
+<div class="line"><button id="read">Read report →</button><button id="clear">Clear</button><small>● &nbsp; Processed locally · No upload</small></div>
+<div role="status"></div>
+</section>
+<article hidden tabindex="-1"></article>
+<h2>Reading the results</h2>
+<p>Each row groups messages reported by one receiver. A source IP can appear several times with different outcomes. Counts describe reported messages, not individual email contents or unique incidents.</p>
+<p>DMARC passes when SPF or DKIM passes with a domain aligned to the visible From domain. A raw pass for a different domain can still fail alignment. The reader uses the receiver’s alignment results. Disposition describes its reported DMARC action and does not prove inbox delivery.</p>
+<p>Supports common legacy reports and <a href="https://www.rfc-editor.org/rfc/rfc9990.html">RFC 9990</a>. Use UTF-8 XML up to 10 MiB and 5,000 records. Extract ZIP archives first. Check the sender independently before changing policy.</p>
+</main>
+<footer><a href="https://tools.valoire.studio">More Valoire tools ↗</a><a href="https://dat2503.github.io/tls-rpt-report-reader/">TLS-RPT reader ↗</a><a href="https://api.valoire.studio">Paid Valoire API ↗</a></footer>
+</html>

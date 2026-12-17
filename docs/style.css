@@ -1,0 +1,24 @@
+*{box-sizing:border-box}
+body{background:#f6f7f2;color:#142f2d;font:16px/1.55 system-ui;margin:auto;width:min(1100px,92%)}
+header,footer,.line{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding:24px 0;border-bottom:1px solid #ced8cf}
+footer{border-top:1px solid #ced8cf;margin-top:46px}
+main{padding-top:5vw}a,button{color:#096558;text-underline-offset:4px}
+header a{text-decoration:none}header b{font-size:19px;color:#153c34}
+.tag,small{color:#126b53;font-weight:600}.tag{font: bold 13px monospace;letter-spacing:2px}
+h1{font-size:clamp(36px,5vw,64px);letter-spacing:-.055em;line-height:1.07;margin:16px 0}
+p{max-width:78ch;color:#435a55}h1+p{font-size:19px}
+section,article{background:white;border:1px solid #d5ddd5;border-radius:18px;padding:clamp(16px,3vw,32px);margin:32px 0;box-shadow:0 5px 18px #14312608}
+button,.file{border:none;border-radius:8px;padding:11px 17px;font:600 15px system-ui;cursor:pointer;background:#edf4ee}
+#read{background:#095749;color:white}button:hover,.file:hover{filter:brightness(.93)}
+.file{display:inline-block;position:relative;overflow:hidden;vertical-align:middle;margin:16px 10px 0 0}
+input{position:absolute;inset:0;width:100%;opacity:0;cursor:pointer}.file:focus-within{outline:2px solid teal}
+#filename{display:inline-block;margin-top:16px;color:#576c66;font-size:14px}
+textarea{display:block;width:100%;resize:vertical;height:148px;padding:16px;background:#fafbf8;border:1px solid #bacbc2;border-radius:10px;margin:18px 0;font:14px/1.5 monospace}
+small,#sample{margin-left:auto}strong{font-size:21px}
+[role=status]:not(:empty){margin-top:16px;color:#a03716}
+article{outline:none;overflow-wrap:anywhere}article h2{margin:0}
+.scroll{overflow:auto}table{border-collapse:collapse;width:100%;min-width:810px;font-size:14px}
+th,td{text-align:left;vertical-align:top;border-bottom:1px solid #dce3dc;padding:12px 8px;white-space:pre-line;max-width:220px}
+th{background:#eef4ef}.pass{color:#08634b}.fail{color:#ad3718}
+@media(max-width:600px){small{margin:0;width:100%}#sample{padding:10px}strong{font-size:18px}}
